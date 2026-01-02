@@ -1,0 +1,2 @@
+source D:/Embedded/esp_project/MEMS_MPU-6050_esp-c3/build/bootloader/gdbinit/symbols
+source D:/Embedded/esp_project/MEMS_MPU-6050_esp-c3/build/bootloader/gdbinit/connect

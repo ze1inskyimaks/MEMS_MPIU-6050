@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "esp-idf/esp_idf_lib_helpers",
+		"source" : "D:/Embedded/esp/esp-idf-lib/components/esp_idf_lib_helpers"
+	}
+}

@@ -1,0 +1,8 @@
+﻿//
+// Created by autoh on 02.01.2026.
+//
+
+#ifndef MEMS_MPU_6050_ESP_C3_TCP_CLIENT_H
+#define MEMS_MPU_6050_ESP_C3_TCP_CLIENT_H
+
+#endif //MEMS_MPU_6050_ESP_C3_TCP_CLIENT_H

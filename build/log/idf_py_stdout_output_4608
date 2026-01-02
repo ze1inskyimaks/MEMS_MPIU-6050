@@ -1,0 +1,212 @@
+Command: C:\Users\autoh\.espressif\python_env\idf6.0_py3.13_env\Scripts\python.exe D:\Embedded\esp\esp-idf\tools/idf_monitor.py -p COM9 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace D:\Embedded\esp_project\MEMS_MPU-6050_esp-c3\build\MEMS_MPU-6050_esp-c3.elf D:\Embedded\esp_project\MEMS_MPU-6050_esp-c3\build\bootloader\bootloader.elf --force-color -m 'C:\Users\autoh\.espressif\python_env\idf6.0_py3.13_env\Scripts\python.exe' 'D:\Embedded\esp\esp-idf\tools\idf.py'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40383150
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5830,len:0x15c4
+load:0x403cbf10,len:0xc6c
+load:0x403ce710,len:0x2fc4
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v6.0-dev-2810-g800f141f94 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 31 2025 17:12:11[0m
+[0;32mI (25) boot: chip revision: v0.4[0m
+[0;32mI (26) boot: efuse block revision: v1.3[0m
+[0;32mI (30) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (34) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (37) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Enabling RNG early entropy source...[0m
+[0;32mI (45) boot: Partition Table:[0m
+[0;32mI (48) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (54) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (61) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (67) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (74) boot: End of partition table[0m
+[0;32mI (77) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0aa50h ( 43600) map[0m
+[0;32mI (92) esp_image: segment 1: paddr=0001aa78 vaddr=3fc8a400 size=01590h (  5520) load[0m
+[0;32mI (93) esp_image: segment 2: paddr=0001c010 vaddr=40380000 size=04008h ( 16392) load[0m
+[0;32mI (102) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=1ab9ch (109468) map[0m
+[0;32mI (124) esp_image: segment 4: paddr=0003abc4 vaddr=40384008 size=06324h ( 25380) load[0m
+[0;32mI (129) esp_image: segment 5: paddr=00040ef0 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (132) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (133) boot: Disabling RNG early entropy source...[0m
+[0;32mI (149) cpu_start: Unicore app[0m
+[0;32mI (157) cpu_start: GPIO 20 and 21 are used as console UART I/O pins[0m
+[0;32mI (158) cpu_start: Pro cpu start user code[0m
+[0;32mI (158) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (160) app_init: Application information:[0m
+[0;32mI (163) app_init: Project name:     MEMS_MPU-6050_esp-c3[0m
+[0;32mI (168) app_init: App version:      1[0m
+[0;32mI (172) app_init: Compile time:     Dec 30 2025 23:24:36[0m
+[0;32mI (177) app_init: ELF file SHA256:  45cd9a3d8...[0m
+[0;32mI (181) app_init: ESP-IDF:          v6.0-dev-2810-g800f141f94[0m
+[0;32mI (187) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (190) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (194) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (198) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (205) heap_init: At 3FC8C8F0 len 00033710 (205 KiB): RAM[0m
+[0;32mI (210) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (216) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (222) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (228) spi_flash: detected chip: generic[0m
+[0;32mI (231) spi_flash: flash io: dio[0m
+[0;33mW (234) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (246) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (252) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (259) main_task: Started on CPU0[0m
+[0;32mI (259) main_task: Calling app_main()[0m
+[0;32mI (259) i2cdev: [Port 0] First initialization. Configuring bus with SDA=1, SCL=0 (Pullups SCL:0 SDA:0)[0m
+[0;32mI (269) i2cdev: [Port 0] Successfully installed I2C master bus (Handle: 0x3fc8ee90).[0m
+[0;32mI (279) MEMS: Found MPU60x0 device[0m
+[0;32mI (279) i2cdev: [0x68 at 0] Device added successfully (Device Handle: 0x3fc8f374, Speed: 1000000 Hz).[0m
+[0;32mI (289) MEMS: Accel range: 0[0m
+[0;32mI (289) MEMS: Gyro range:  0[0m
+[0;32mI (299) MEMS: **********************************************************************[0m
+[0;32mI (299) MEMS: Acceleration: x=1.0488   y=-0.0161   z=0.0310[0m
+[0;32mI (309) MEMS: Rotation:     x=-2.0142   y=1.1673   z=-0.4349[0m
+[0;32mI (309) MEMS: Temperature:  23.3[0m
+[0;32mI (1319) MEMS: **********************************************************************[0m
+[0;32mI (1319) MEMS: Acceleration: x=1.0532   y=-0.0137   z=0.0266[0m
+[0;32mI (1319) MEMS: Rotation:     x=-1.8616   y=1.0376   z=-0.3281[0m
+[0;32mI (1319) MEMS: Temperature:  23.2[0m
+[0;32mI (2329) MEMS: **********************************************************************[0m
+[0;32mI (2329) MEMS: Acceleration: x=1.0520   y=-0.0151   z=0.0242[0m
+[0;32mI (2329) MEMS: Rotation:     x=-2.0370   y=1.1673   z=-0.3510[0m
+[0;32mI (2329) MEMS: Temperature:  23.3[0m
+[0;32mI (3339) MEMS: **********************************************************************[0m
+[0;32mI (3339) MEMS: Acceleration: x=1.0562   y=-0.0181   z=0.0295[0m
+[0;32mI (3339) MEMS: Rotation:     x=-2.0294   y=0.8926   z=-0.4120[0m
+[0;32mI (3339) MEMS: Temperature:  23.3[0m
+[0;32mI (4349) MEMS: **********************************************************************[0m
+[0;32mI (4349) MEMS: Acceleration: x=1.0522   y=-0.0125   z=0.0378[0m
+[0;32mI (4349) MEMS: Rotation:     x=-2.1133   y=0.8698   z=-0.3662[0m
+[0;32mI (4349) MEMS: Temperature:  23.3[0m
+[0;32mI (5359) MEMS: **********************************************************************[0m
+[0;32mI (5359) MEMS: Acceleration: x=1.0508   y=-0.0129   z=0.0276[0m
+[0;32mI (5359) MEMS: Rotation:     x=-1.7624   y=0.9384   z=-0.3281[0m
+[0;32mI (5359) MEMS: Temperature:  23.3[0m
+[0;32mI (6369) MEMS: **********************************************************************[0m
+[0;32mI (6369) MEMS: Acceleration: x=1.0476   y=-0.0127   z=0.0283[0m
+[0;32mI (6369) MEMS: Rotation:     x=-1.8921   y=1.0376   z=-0.4959[0m
+[0;32mI (6369) MEMS: Temperature:  23.3[0m
+[0;32mI (7379) MEMS: **********************************************************************[0m
+[0;32mI (7379) MEMS: Acceleration: x=1.0544   y=-0.0203   z=0.0286[0m
+[0;32mI (7379) MEMS: Rotation:     x=-2.0599   y=1.2512   z=-0.2823[0m
+[0;32mI (7379) MEMS: Temperature:  23.4[0m
+[0;32mI (8389) MEMS: **********************************************************************[0m
+[0;32mI (8389) MEMS: Acceleration: x=1.0522   y=-0.0144   z=0.0266[0m
+[0;32mI (8389) MEMS: Rotation:     x=-2.1820   y=0.9918   z=-0.3738[0m
+[0;32mI (8389) MEMS: Temperature:  23.3[0m
+[0;32mI (9399) MEMS: **********************************************************************[0m
+[0;32mI (9399) MEMS: Acceleration: x=1.0454   y=-0.0151   z=0.0293[0m
+[0;32mI (9399) MEMS: Rotation:     x=-1.8997   y=0.9460   z=-0.2823[0m
+[0;32mI (9399) MEMS: Temperature:  23.4[0m
+[0;32mI (10409) MEMS: **********************************************************************[0m
+[0;32mI (10409) MEMS: Acceleration: x=1.0469   y=-0.0176   z=0.0261[0m
+[0;32mI (10409) MEMS: Rotation:     x=-2.0142   y=0.8926   z=-0.1678[0m
+[0;32mI (10409) MEMS: Temperature:  23.2[0m
+[0;32mI (11419) MEMS: **********************************************************************[0m
+[0;32mI (11419) MEMS: Acceleration: x=1.0537   y=-0.0142   z=0.0259[0m
+[0;32mI (11419) MEMS: Rotation:     x=-2.0828   y=1.0834   z=-0.4883[0m
+[0;32mI (11419) MEMS: Temperature:  23.3[0m
+[0;32mI (12429) MEMS: **********************************************************************[0m
+[0;32mI (12429) MEMS: Acceleration: x=1.0542   y=-0.0149   z=0.0349[0m
+[0;32mI (12429) MEMS: Rotation:     x=-1.9684   y=1.1368   z=-0.2594[0m
+[0;32mI (12429) MEMS: Temperature:  23.4[0m
+[0;32mI (13439) MEMS: **********************************************************************[0m
+[0;32mI (13439) MEMS: Acceleration: x=1.0571   y=-0.0198   z=0.0283[0m
+[0;32mI (13439) MEMS: Rotation:     x=-2.0828   y=0.9918   z=-0.4120[0m
+[0;32mI (13439) MEMS: Temperature:  23.3[0m
+[0;32mI (14449) MEMS: **********************************************************************[0m
+[0;32mI (14449) MEMS: Acceleration: x=0.7578   y=0.6284   z=-0.2131[0m
+[0;32mI (14449) MEMS: Rotation:     x=-4.1962   y=20.7062   z=-20.5383[0m
+[0;32mI (14449) MEMS: Temperature:  23.3[0m
+[0;32mI (15459) MEMS: **********************************************************************[0m
+[0;32mI (15459) MEMS: Acceleration: x=0.7634   y=0.7471   z=-0.3198[0m
+[0;32mI (15459) MEMS: Rotation:     x=4.4479   y=-13.2294   z=-3.0136[0m
+[0;32mI (15459) MEMS: Temperature:  23.4[0m
+[0;32mI (16469) MEMS: **********************************************************************[0m
+[0;32mI (16469) MEMS: Acceleration: x=1.0725   y=-0.0208   z=-0.1455[0m
+[0;32mI (16469) MEMS: Rotation:     x=40.9393   y=-4.5242   z=-27.8091[0m
+[0;32mI (16469) MEMS: Temperature:  23.4[0m
+[0;32mI (17479) MEMS: **********************************************************************[0m
+[0;32mI (17479) MEMS: Acceleration: x=1.0686   y=0.0852   z=-0.0864[0m
+[0;32mI (17479) MEMS: Rotation:     x=16.7160   y=-9.6359   z=4.2648[0m
+[0;32mI (17479) MEMS: Temperature:  23.4[0m
+[0;32mI (18489) MEMS: **********************************************************************[0m
+[0;32mI (18489) MEMS: Acceleration: x=0.2664   y=0.5869   z=-0.1897[0m
+[0;32mI (18489) MEMS: Rotation:     x=-2.4414   y=-115.6464   z=-25.5051[0m
+[0;32mI (18489) MEMS: Temperature:  23.3[0m
+[0;32mI (19499) MEMS: **********************************************************************[0m
+[0;32mI (19499) MEMS: Acceleration: x=1.9999   y=-0.0127   z=0.2673[0m
+[0;32mI (19499) MEMS: Rotation:     x=32.8522   y=42.5797   z=54.0466[0m
+[0;32mI (19499) MEMS: Temperature:  23.3[0m
+[0;32mI (20509) MEMS: **********************************************************************[0m
+[0;32mI (20509) MEMS: Acceleration: x=1.2324   y=-0.2913   z=0.1357[0m
+[0;32mI (20509) MEMS: Rotation:     x=46.8292   y=-6.2714   z=3.3340[0m
+[0;32mI (20509) MEMS: Temperature:  23.2[0m
+[0;32mI (21519) MEMS: **********************************************************************[0m
+[0;32mI (21519) MEMS: Acceleration: x=1.0713   y=-0.0146   z=0.0579[0m
+[0;32mI (21519) MEMS: Rotation:     x=-1.9531   y=1.1139   z=-0.4349[0m
+[0;32mI (21519) MEMS: Temperature:  23.4[0m
+[0;32mI (22529) MEMS: **********************************************************************[0m
+[0;32mI (22529) MEMS: Acceleration: x=1.0457   y=-0.0215   z=0.0410[0m
+[0;32mI (22529) MEMS: Rotation:     x=-1.9684   y=1.1597   z=-0.2289[0m
+[0;32mI (22529) MEMS: Temperature:  23.3[0m
+[0;32mI (23539) MEMS: **********************************************************************[0m
+[0;32mI (23539) MEMS: Acceleration: x=1.0488   y=-0.0164   z=0.0344[0m
+[0;32mI (23539) MEMS: Rotation:     x=-2.0981   y=1.2436   z=-0.2975[0m
+[0;32mI (23539) MEMS: Temperature:  23.4[0m
+[0;32mI (24549) MEMS: **********************************************************************[0m
+[0;32mI (24549) MEMS: Acceleration: x=1.0474   y=-0.0151   z=0.0354[0m
+[0;32mI (24549) MEMS: Rotation:     x=-2.1286   y=0.9842   z=-0.2289[0m
+[0;32mI (24549) MEMS: Temperature:  23.3[0m
+[0;32mI (25559) MEMS: **********************************************************************[0m
+[0;32mI (25559) MEMS: Acceleration: x=1.0530   y=-0.0193   z=0.0359[0m
+[0;32mI (25559) MEMS: Rotation:     x=-2.1591   y=0.7477   z=-0.3586[0m
+[0;32mI (25559) MEMS: Temperature:  23.4[0m
+[0;32mI (26569) MEMS: **********************************************************************[0m
+[0;32mI (26569) MEMS: Acceleration: x=1.0522   y=-0.0208   z=0.0403[0m
+[0;32mI (26569) MEMS: Rotation:     x=-2.0752   y=0.9689   z=-0.2518[0m
+[0;32mI (26569) MEMS: Temperature:  23.4[0m
+[0;32mI (27579) MEMS: **********************************************************************[0m
+[0;32mI (27579) MEMS: Acceleration: x=1.0474   y=-0.0161   z=0.0369[0m
+[0;32mI (27579) MEMS: Rotation:     x=-2.0142   y=1.2512   z=-0.3433[0m
+[0;32mI (27579) MEMS: Temperature:  23.4[0m
+[0;32mI (28589) MEMS: **********************************************************************[0m
+[0;32mI (28589) MEMS: Acceleration: x=1.0488   y=-0.0156   z=0.0398[0m
+[0;32mI (28589) MEMS: Rotation:     x=-1.9455   y=1.2283   z=-0.3967[0m
+[0;32mI (28589) MEMS: Temperature:  23.3[0m
+[0;32mI (29599) MEMS: **********************************************************************[0m
+[0;32mI (29599) MEMS: Acceleration: x=1.0537   y=-0.0142   z=0.0400[0m
+[0;32mI (29599) MEMS: Rotation:     x=-1.9150   y=1.1139   z=-0.3281[0m
+[0;32mI (29599) MEMS: Temperature:  23.4[0m
+[0;32mI (30609) MEMS: **********************************************************************[0m
+[0;32mI (30609) MEMS: Acceleration: x=1.0537   y=-0.0168   z=0.0369[0m
+[0;32mI (30609) MEMS: Rotation:     x=-2.0447   y=0.8011   z=-0.5188[0m
+[0;32mI (30609) MEMS: Temperature:  23.3[0m
+[0;32mI (31619) MEMS: **********************************************************************[0m
+[0;32mI (31619) MEMS: Acceleration: x=1.0520   y=-0.0166   z=0.0393[0m
+[0;32mI (31619) MEMS: Rotation:     x=-1.9073   y=0.8926   z=-0.3738[0m
+[0;32mI (31619) MEMS: Temperature:  23.4[0m
+[0;32mI (32629) MEMS: **********************************************************************[0m
+[0;32mI (32629) MEMS: Acceleration: x=1.0542   y=-0.0186   z=0.0444[0m
+[0;32mI (32629) MEMS: Rotation:     x=-2.2278   y=0.9842   z=-0.4044[0m
+[0;32mI (32629) MEMS: Temperature:  23.4[0m
+[0;32mI (33639) MEMS: **********************************************************************[0m
+[0;32mI (33639) MEMS: Acceleration: x=1.0911   y=-0.0317   z=0.0771[0m
+[0;32mI (33639) MEMS: Rotation:     x=-11.9324   y=-11.0626   z=-0.5722[0m
+[0;32mI (33639) MEMS: Temperature:  23.4[0m
+[0;32mI (34649) MEMS: **********************************************************************[0m
+[0;32mI (34649) MEMS: Acceleration: x=1.0503   y=-0.0154   z=0.0498[0m
+[0;32mI (34649) MEMS: Rotation:     x=-2.3041   y=0.9232   z=-0.4883[0m
+[0;32mI (34649) MEMS: Temperature:  23.4[0m
+[0;32mI (35659) MEMS: **********************************************************************[0m
+[0;32mI (35659) MEMS: Acceleration: x=1.0510   y=-0.0239   z=0.0488[0m
+[0;32mI (35659) MEMS: Rotation:     x=-2.1210   y=1.2512   z=-0.2823[0m
+[0;32mI (35659) MEMS: Temperature:  23.4[0m
+[0;32mI (36669) MEMS: **********************************************************************[0m
+[0;32mI (36669) MEMS: Acceleration: x=1.0481   y=-0.0161   z=0.0410[0m
+[0;32mI (36669) MEMS: Rotation:     x=-2.0523   y=0.8926   z=-0.3586[0m
+[0;32mI (36669) MEMS: Temperature:  23.4[0m
