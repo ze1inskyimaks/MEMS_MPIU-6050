@@ -14,5 +14,6 @@ typedef struct {
 } wifi_protocol_config_t;
 
 esp_err_t wifi_config_init(wifi_protocol_config_t *config);
+bool wifi_is_connected(void);
 
 #endif //CLOCK_MECHANISM_WIFI_PROTOCOL_H
